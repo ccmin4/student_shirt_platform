@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="cart-page">
+    <h1>Upload Design</h1>
+
+    <div class="order-summary">
+        <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <label>Product Name</label>
+            <input class="form-input" type="text" name="name">
+
+            <label>Description</label>
+            <textarea class="form-input" name="description"></textarea>
+
+            <label>Price</label>
+            <input class="form-input" type="number" step="0.01" name="price">
+
+            <label>Designer Name</label>
+            <input class="form-input" type="text" name="designer">
+
+            <label>Rating</label>
+            <input class="form-input" type="number" step="0.1" name="rating" value="4.5">
+
+            <label>Product Image</label>
+            <input class="form-input" type="file" name="image">
+
+            <button class="checkout-btn" type="submit">Upload Product</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

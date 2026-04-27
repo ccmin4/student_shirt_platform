@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero">
+    <h1>Unique Designs by Students</h1>
+    <p>Support campus creativity. Wear the art you love.</p>
+
+    <form class="search-box">
+        <input type="text" placeholder="Search unique designs...">
+        <button>Search</button>
+    </form>
+</section>
+
+<section class="content">
+    <h2>Popular Designs</h2>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img">👕</div>
+            <h3>Pop Art Doodles</h3>
+            <p>By Yvonne Luo</p>
+            <div class="product-bottom">
+                <span class="price">RM 35.00</span>
+                <span>⭐ 4.9</span>
+            </div>
+            <a class="btn" href="/orders/cart/">Add to Cart</a>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">👕</div>
+            <h3>Abstract Line Art</h3>
+            <p>By Cheong Choon Min</p>
+            <div class="product-bottom">
+                <span class="price">RM 64.00</span>
+                <span>⭐ 4.8</span>
+            </div>
+            <a class="btn" href="/orders/cart/">Add to Cart</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
